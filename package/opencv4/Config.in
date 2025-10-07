@@ -365,6 +365,12 @@ config BR2_PACKAGE_OPENCV4_WITH_V4L
 	  If the package libv4l is enabled, its support is
 	  automatically enabled.
 
+config BR2_PACKAGE_OPENCV4_WITH_FREETYPE
+	bool "With FreeType"
+
+config BR2_PACKAGE_OPENCV4_WITH_VFPV4
+	bool "With VFPV4"
+
 config BR2_PACKAGE_OPENCV4_WITH_WEBP
 	bool "webp support"
 	select BR2_PACKAGE_WEBP
